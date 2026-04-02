@@ -45,7 +45,7 @@ const TYPE_CONFIG = {
   }
 };
 
-export function ImportantAnnouncementModal() {
+export function AnnouncementModal() {
   const pathname = usePathname();
   const [announcement, setAnnouncement] = useState<Announcement | null>(null);
   const [isVisible, setIsVisible] = useState(false);
@@ -101,8 +101,8 @@ export function ImportantAnnouncementModal() {
       )}>
         <div className="relative p-8 text-center">
           <div className={cn(
-            "mx-auto mb-6 flex h-16 w-16 items-center justify-center rounded-2xl border transition-transform duration-500 hover:scale-110",
-            config.bg, config.color, config.border
+            "mx-auto mb-6 flex h-16 w-16 items-center justify-center rounded-2xl transition-transform duration-500 hover:scale-110",
+            config.bg, config.color
           )}>
             {config.icon}
           </div>
